@@ -1,0 +1,21 @@
+{
+  "name": "inm320-assign3-css-precompiler",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "fast": "lite-server --baseDir='public'",
+    "go": "sass --watch src/scss/stylesheet.scss:public/assets/css/style.css",
+    "start": "concurrently \"npm run fast\" \"npm run go\""
+  },
+  "keywords": [],
+  "author": "Shanthos Thirunavukkarasu",
+  "license": "ISC",
+  "dependencies": {
+    "lite-server": "^2.6.1"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1",
+    "sass": "^1.100.0"
+  },
+  "description": ""
+}
